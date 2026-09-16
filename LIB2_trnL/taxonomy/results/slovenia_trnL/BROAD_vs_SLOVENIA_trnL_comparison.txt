@@ -1,0 +1,343 @@
+=== BROAD vs SLOVENIA-LOCAL trnL ===
+OTUs compared:                 130
+Identical accepted taxonomy:   53
+Changed accepted taxonomy:     77
+
+=== TAXONOMIC RESOLUTION ===
+Local database deeper:         61
+Same deepest level:            55
+Local database shallower:      14
+
+=== BROAD DATABASE ===
+Species: 9
+Genus: 37
+Family: 31
+Order: 6
+Class: 46
+Phylum: 1
+Kingdom: 0
+Unclassified: 0
+Unique accepted genera:  24
+Unique accepted species: 6
+
+=== SLOVENIA-LOCAL DATABASE ===
+Species: 31
+Genus: 27
+Family: 43
+Order: 1
+Class: 27
+Phylum: 1
+Kingdom: 0
+Unclassified: 0
+Unique accepted genera:  31
+Unique accepted species: 19
+
+=== CHANGED OTUs ===
+
+OTU1
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Solanales,f:Solanaceae
+
+OTU10
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Abies
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Abies,s:Abies_cephalonica
+
+OTU101
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+
+OTU103
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+
+OTU106
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+
+OTU107
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Fabales,f:Fabaceae,g:Lotus
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Fabales,f:Fabaceae,g:Lotus,s:Lotus_corniculatus
+
+OTU108
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Asterales,f:Asteraceae
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Asterales,f:Asteraceae,g:Senecio,s:Senecio_nemorensis
+
+OTU109
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Oxalidales,f:Oxalidaceae,g:Oxalis,s:Oxalis_acetosella
+
+OTU11
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Solanales,f:Solanaceae
+
+OTU110
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Sapindales,f:Sapindaceae,g:Acer
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Sapindales,f:Sapindaceae,g:Acer,s:Acer_campestre
+
+OTU113
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Juncaceae,g:Juncus
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Juncaceae,g:Juncus,s:Juncus_effusus
+
+OTU114
+  BROAD [Species]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Picea,s:Picea_alcoquiana
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Picea
+
+OTU115
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Salicaceae,g:Salix
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Salicaceae,g:Salix,s:Salix_appendiculata
+
+OTU116
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Gentianales,f:Rubiaceae
+  LOCAL [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+
+OTU117
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+
+OTU118
+  BROAD [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Asparagales,f:Asparagaceae,g:Aphyllanthes,s:Aphyllanthes_monspeliensis
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+
+OTU12
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+
+OTU121
+  BROAD [Species]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Cupressales,f:Cupressaceae,g:Hesperocyparis,s:Hesperocyparis_arizonica
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Cupressales,f:Cupressaceae
+
+OTU14
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Violaceae,g:Viola
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Violaceae,g:Viola,s:Viola_collina
+
+OTU17
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ericales,f:Primulaceae
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ericales,f:Primulaceae,g:Primula
+
+OTU18
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Poaceae
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Poaceae,g:Stipa,s:Stipa_pulcherrima
+
+OTU19
+  BROAD [Order]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Fagales
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Fagales,f:Betulaceae,g:Carpinus,s:Carpinus_betulus
+
+OTU2
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+
+OTU20
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Plantaginaceae
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Plantaginaceae,g:Veronica,s:Veronica_chamaedrys
+
+OTU21
+  BROAD [Species]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Picea,s:Picea_alcoquiana
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Picea
+
+OTU24
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Abies
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Abies,s:Abies_cephalonica
+
+OTU25
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ranunculales,f:Ranunculaceae,g:Helleborus,s:Helleborus_atrorubens
+
+OTU26
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae,g:Lamium
+
+OTU27
+  BROAD [Species]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Abies,s:Abies_amabilis
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Abies,s:Abies_cephalonica
+
+OTU28
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+
+OTU29
+  BROAD [Order]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Oleaceae,g:Fraxinus
+
+OTU3
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+
+OTU31
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Violaceae,g:Viola
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Violaceae,g:Viola,s:Viola_collina
+
+OTU32
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Boraginales,f:Boraginaceae
+
+OTU33
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Poaceae
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Poaceae,g:Stipa,s:Stipa_pulcherrima
+
+OTU35
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae,g:Lamium
+
+OTU36
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ericales,f:Primulaceae,g:Cyclamen
+  LOCAL [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+
+OTU39
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae,g:Lamium
+
+OTU4
+  BROAD [Order]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Fagales
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Fagales,f:Betulaceae,g:Carpinus,s:Carpinus_betulus
+
+OTU40
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Asterales,f:Asteraceae
+
+OTU44
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ericales,f:Primulaceae,g:Cyclamen
+  LOCAL [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+
+OTU45
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Abies
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Pinopsida,o:Pinales,f:Pinaceae,g:Abies,s:Abies_cephalonica
+
+OTU48
+  BROAD [Order]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Hypericaceae,g:Hypericum
+
+OTU50
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ericales,f:Primulaceae,g:Primula
+
+OTU52
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Piperales,f:Asaraceae,g:Asarum
+  LOCAL [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+
+OTU53
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Asterales,f:Asteraceae
+
+OTU56
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+
+OTU57
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Euphorbiaceae
+  LOCAL [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+
+OTU58
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+
+OTU59
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ericales,f:Primulaceae,g:Cyclamen
+  LOCAL [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+
+OTU6
+  BROAD [Order]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Fagales
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Fagales,f:Betulaceae
+
+OTU60
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Boraginales,f:Boraginaceae
+
+OTU61
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Boraginales,f:Boraginaceae
+
+OTU62
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ericales,f:Primulaceae
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ericales,f:Primulaceae,g:Lysimachia,s:Lysimachia_vulgaris
+
+OTU63
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae,g:Ajuga
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae,g:Ajuga,s:Ajuga_reptans
+
+OTU64
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ericales,f:Primulaceae,g:Cyclamen
+  LOCAL [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+
+OTU65
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Violaceae,g:Viola
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Violaceae,g:Viola,s:Viola_collina
+
+OTU68
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+
+OTU69
+  BROAD [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Gentianales,f:Apocynaceae,g:Vinca,s:Vinca_difformis
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Gentianales,f:Apocynaceae,g:Vinca,s:Vinca_major
+
+OTU7
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Poaceae
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Poaceae,g:Stipa,s:Stipa_pulcherrima
+
+OTU75
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae,g:Amelanchier,s:Amelanchier_ovalis
+
+OTU76
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+
+OTU78
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+
+OTU8
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Solanales,f:Solanaceae
+
+OTU82
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae,g:Lamium
+
+OTU84
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Gentianales,f:Rubiaceae
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Gentianales,f:Rubiaceae,g:Galium
+
+OTU85
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Juncaceae,g:Juncus
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Poales,f:Juncaceae,g:Juncus,s:Juncus_effusus
+
+OTU86
+  BROAD [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Sapindales,f:Sapindaceae
+  LOCAL [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Sapindales,f:Sapindaceae,g:Acer
+
+OTU87
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae,g:Geum,s:Geum_aleppicum
+
+OTU88
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Piperales,f:Asaraceae,g:Asarum
+  LOCAL [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+
+OTU9
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Rosales,f:Rosaceae
+
+OTU92
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Lamiales,f:Lamiaceae
+
+OTU93
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Saxifragales,f:Saxifragaceae,g:Chrysosplenium
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Saxifragales,f:Saxifragaceae,g:Chrysosplenium,s:Chrysosplenium_alternifolium
+
+OTU94
+  BROAD [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Boraginales,f:Boraginaceae
+
+OTU96
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ranunculales,f:Ranunculaceae,g:Aconitum
+  LOCAL [Family]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Ranunculales,f:Ranunculaceae
+
+OTU97
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Salicaceae,g:Salix
+  LOCAL [Species]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Malpighiales,f:Salicaceae,g:Salix,s:Salix_appendiculata
+
+OTU99
+  BROAD [Genus]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida,o:Piperales,f:Asaraceae,g:Asarum
+  LOCAL [Class]: k:Viridiplantae,p:Streptophyta,c:Magnoliopsida
