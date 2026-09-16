@@ -1,0 +1,4 @@
+LIB3 T180 FINAL TARGET FUNGI
+Samples: 20
+Target fungal ASVs: 253
+Target fungal reads: 324535

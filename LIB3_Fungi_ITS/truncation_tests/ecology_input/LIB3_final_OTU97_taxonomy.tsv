@@ -1,0 +1,184 @@
+OTU_ID	Kingdom	Phylum	Class	Order	Family	Genus	Species	Deepest_Rank
+OTU4	Fungi	Ascomycota	Leotiomycetes	Thelebolales	Thelebolaceae			Family
+OTU1	Fungi							Kingdom
+OTU3	Fungi							Kingdom
+OTU2	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU7	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	Coprinopsis	Coprinopsis semitalis	Species
+OTU5	Fungi	Ascomycota	Sordariomycetes	Sordariales	Podosporaceae	Podospora	Podospora pyriformis	Species
+OTU6	Fungi							Kingdom
+OTU8	Fungi	Ascomycota	Pezizomycetes	Pezizales	Ascobolaceae	Ascobolus		Genus
+OTU9	Fungi							Kingdom
+OTU10	Fungi							Kingdom
+OTU11	Fungi	Ascomycota	Sordariomycetes	Sordariales	Neoschizotheciaceae	Apodus	Apodus deciduus	Species
+OTU17	Fungi	Ascomycota	Dothideomycetes	Venturiales	Venturiaceae	Venturia		Genus
+OTU15	Fungi	Ascomycota	Pezizomycetes	Pezizales				Order
+OTU12	Fungi	Basidiomycota	Tremellomycetes	Cystofilobasidiales	Mrakiaceae	Tausonia	Tausonia pullulans	Species
+OTU14	Fungi	Basidiomycota	Cystobasidiomycetes	Cystobasidiales	Cystobasidiaceae	Cystobasidium		Genus
+OTU13	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU16	Fungi	Ascomycota	Sordariomycetes	Sordariales	Podosporaceae			Family
+OTU18	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU20	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU19	Fungi							Kingdom
+OTU22	Fungi	Ascomycota	Pezizomycotina cls Incertae sedis	Pezizomycotina ord Incertae sedis	Pezizomycotina fam Incertae sedis	Triscelophorus		Genus
+OTU21	Fungi							Kingdom
+OTU23	Fungi	Basidiomycota	Cystobasidiomycetes	Cystobasidiales	Cystobasidiaceae	Cystobasidium	Cystobasidium raffinophilum	Species
+OTU24	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU25	Fungi							Kingdom
+OTU26	Fungi	Ascomycota	Pezizomycetes	Pezizales	Pezizaceae	Peziza		Genus
+OTU27	Fungi							Kingdom
+OTU30	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU32	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	Lacrymaria		Genus
+OTU28	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae			Family
+OTU29	Fungi	Ascomycota	Pezizomycetes	Pezizales				Order
+OTU31	Fungi	Ascomycota	Leotiomycetes	Thelebolales	Thelebolaceae			Family
+OTU33	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU34	Fungi	Ascomycota						Phylum
+OTU38	Fungi	Ascomycota	Sordariomycetes	Microascales	Microascaceae	Acaulium	Acaulium caviariforme	Species
+OTU37	Fungi	Ascomycota	Sordariomycetes	Sordariales	Lasiosphaeriaceae			Family
+OTU36	Fungi	Basidiomycota	Agaricomycetes	Agaricales				Order
+OTU35	Fungi	Ascomycota	Sordariomycetes					Class
+OTU39	Fungi							Kingdom
+OTU40	Fungi	Basidiomycota	Agaricomycetes	Cantharellales	Ceratobasidiaceae			Family
+OTU41	Fungi	Ascomycota	Dothideomycetes	Pleosporales	Sporormiaceae	Sporormiella	Sporormiella pulchella	Species
+OTU43	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Strophariaceae	Hypholoma	Hypholoma capnoides	Species
+OTU42	Fungi	Ascomycota	Pezizomycetes	Pezizales				Order
+OTU44	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Physalacriaceae	Armillaria	Armillaria borealis	Species
+OTU45	Fungi	Ascomycota	Dothideomycetes					Class
+OTU46	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU48	Fungi	Ascomycota	Sordariomycetes	Sordariales	Podosporaceae	Podospora		Genus
+OTU47	Fungi							Kingdom
+OTU49	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU50	Fungi	Mucoromycota	Mucoromycetes	Mucorales	Pilobolaceae	Pilobolus	Pilobolus crystallinus	Species
+OTU51	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU52	Fungi	Basidiomycota	Cystobasidiomycetes	Cystobasidiales	Cystobasidiaceae	Cystobasidium		Genus
+OTU55	Fungi	Ascomycota	Sordariomycetes	Diaporthales	Cytosporaceae	Cytospora	Cytospora globosa	Species
+OTU53	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	Coprinellus		Genus
+OTU54	Fungi	Ascomycota	Leotiomycetes	Thelebolales	Thelebolaceae			Family
+OTU56	Fungi	Ascomycota	Sordariomycetes	Sordariales	Neoschizotheciaceae	Cercophora	Cercophora areolata	Species
+OTU59	Fungi	Ascomycota						Phylum
+OTU57	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU58	Fungi	Ascomycota						Phylum
+OTU61	Fungi	Ascomycota	Sordariomycetes	Sordariales	Sordariaceae	Sordaria	Sordaria fimicola	Species
+OTU60	Fungi	Ascomycota	Sordariomycetes	Coniochaetales	Coniochaetaceae	Coniochaeta	Coniochaeta velutina	Species
+OTU62	Fungi	Ascomycota	Sordariomycetes	Coniochaetales	Coniochaetaceae	Coniochaeta		Genus
+OTU63	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	Coprinellus	Coprinellus micaceus	Species
+OTU64	Fungi							Kingdom
+OTU65	Fungi	Ascomycota						Phylum
+OTU66	Fungi	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierellaceae	Podila	Podila humilis	Species
+OTU67	Fungi	Ascomycota	Dothideomycetes	Pleosporales				Order
+OTU71	Fungi	Ascomycota	Pezizomycetes	Pezizales	Pyronemataceae	Scutellinia	Scutellinia cejpii	Species
+OTU68	Fungi	Ascomycota	Sordariomycetes	Microascales	Microascaceae			Family
+OTU69	Fungi							Kingdom
+OTU70	Fungi	Ascomycota	Dothideomycetes	Pleosporales	Sporormiaceae	Sporormiella	Sporormiella vexans	Species
+OTU72	Fungi	Ascomycota	Sordariomycetes	Sordariales	Lasiosphaeriaceae	Schizothecium		Genus
+OTU73	Fungi	Ascomycota	Leotiomycetes					Class
+OTU76	Fungi	Ascomycota	Sordariomycetes					Class
+OTU74	Fungi	Basidiomycota	Agaricomycetes	Sebacinales	Serendipitaceae	Serendipita		Genus
+OTU75	Fungi	Ascomycota						Phylum
+OTU77	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU78	Fungi							Kingdom
+OTU79	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	Coprinopsis		Genus
+OTU80	Fungi							Kingdom
+OTU83	Fungi	Basidiomycota	Tremellomycetes	Cystofilobasidiales	Mrakiaceae	Itersonilia	Itersonilia perplexans	Species
+OTU81	Fungi	Ascomycota	Orbiliomycetes	Orbiliales	Orbiliaceae			Family
+OTU84	Fungi	Ascomycota	Sordariomycetes	Pleurotheciales	Pleurotheciaceae	Pleurotheciella		Genus
+OTU82	Fungi	Basidiomycota	Tremellomycetes	Filobasidiales	Filobasidiaceae	Naganishia		Genus
+OTU85	Fungi	Ascomycota	Sordariomycetes	Coniochaetales	Coniochaetaceae			Family
+OTU86	Fungi	Basidiomycota	Agaricomycetes	Boletales	Paxillaceae	Melanogaster	Melanogaster broomeanus	Species
+OTU87	Fungi	Ascomycota						Phylum
+OTU88	Fungi							Kingdom
+OTU89	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU90	Fungi	Basidiomycota	Agaricomycetes	Geastrales	Geastraceae	Sphaerobolus		Genus
+OTU91	Fungi	Ascomycota	Pezizomycetes	Pezizales	Ascobolaceae	Ascobolus	Ascobolus immersus	Species
+OTU92	Fungi	Ascomycota	Pezizomycetes	Pezizales	Ascobolaceae	Ascobolus		Genus
+OTU93	Fungi	Mucoromycota	Mucoromycetes	Mucorales	Mucoraceae	Mucor	Mucor mucedo	Species
+OTU94	Fungi	Ascomycota	Pezizomycetes	Pezizales	Pyronemataceae	Scutellinia		Genus
+OTU95	Fungi	Basidiomycota	Tremellomycetes	Filobasidiales	Filobasidiaceae	Goffeauzyma	Goffeauzyma gastrica	Species
+OTU96	Fungi							Kingdom
+OTU97	Fungi							Kingdom
+OTU99	Fungi	Ascomycota						Phylum
+OTU102	Fungi							Kingdom
+OTU98	Fungi	Ascomycota	Sordariomycetes	Sordariales	Neoschizotheciaceae	Cercophora	Cercophora areolata	Species
+OTU101	Fungi	Ascomycota	Dothideomycetes	Pleosporales	Sporormiaceae	Sporormiella	Sporormiella leporina	Species
+OTU100	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU103	Fungi	Ascomycota	Sordariomycetes	Hypocreales	Nectriaceae	Mariannaea		Genus
+OTU104	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricales fam Incertae sedis	Clitocybe	Clitocybe nebularis	Species
+OTU107	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	Coprinopsis	Coprinopsis xenobia	Species
+OTU105	Fungi	Ascomycota	Sordariomycetes	Microascales	Microascaceae	Parascedosporium	Parascedosporium putredinis	Species
+OTU106	Fungi							Kingdom
+OTU108	Fungi							Kingdom
+OTU109	Fungi	Ascomycota	Dothideomycetes	Pleosporales	Didymosphaeriaceae	Paraphaeosphaeria	Paraphaeosphaeria parmeliae	Species
+OTU110	Fungi							Kingdom
+OTU111	Fungi	Ascomycota	Leotiomycetes	Thelebolales	Pseudeurotiaceae	Geomyces	Geomyces auratus	Species
+OTU112	Fungi	Ascomycota	Orbiliomycetes	Orbiliales	Orbiliaceae			Family
+OTU116	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricales fam Incertae sedis	Panaeolus	Panaeolus acuminatus	Species
+OTU114	Fungi							Kingdom
+OTU115	Fungi							Kingdom
+OTU113	Fungi	Basidiomycota	Tremellomycetes	Tremellales	Cryptococcaceae	Cryptococcus		Genus
+OTU117	Fungi	Ascomycota	Dothideomycetes	Dothideomycetes ord Incertae sedis	Eremomycetaceae	Arthrographis		Genus
+OTU118	Fungi	Basidiomycota	Geminibasidiomycetes	Geminibasidiales	Geminibasidiaceae	Geminibasidium		Genus
+OTU119	Fungi	Ascomycota	Eurotiomycetes	Eurotiales	Aspergillaceae	Penicillium	Penicillium canescens	Species
+OTU120	Fungi	Chytridiomycota						Phylum
+OTU122	Fungi	Basidiomycota	Tremellomycetes	Cystofilobasidiales	Mrakiaceae	Mrakia		Genus
+OTU121	Fungi							Kingdom
+OTU123	Fungi	Basidiomycota	Tremellomycetes	Filobasidiales	Piskurozymaceae	Solicoccozyma	Solicoccozyma terricola	Species
+OTU124	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricales fam Incertae sedis	Panaeolus		Genus
+OTU125	Fungi	Ascomycota	Sordariomycetes	Hypocreales	Ophiocordycipitaceae	Tolypocladium		Genus
+OTU126	Fungi	Ascomycota	Leotiomycetes	Helotiales	Dermateaceae	Cryptosporiopsis		Genus
+OTU127	Fungi	Ascomycota						Phylum
+OTU128	Fungi	Mucoromycota	Mucoromycetes	Mucorales	Mucoraceae	Mucor	Mucor saturninus	Species
+OTU131	Fungi	Ascomycota	Sordariomycetes					Class
+OTU129	Fungi	Rozellomycota						Phylum
+OTU135	Fungi	Ascomycota	Pezizomycetes	Pezizales	Pezizales fam Incertae sedis	Coprotus	Coprotus epithecioides	Species
+OTU133	Fungi	Ascomycota						Phylum
+OTU130	Fungi	Ascomycota	Dothideomycetes	Pleosporales	Massarinaceae	Stagonospora		Genus
+OTU132	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU134	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	Coprinopsis	Coprinopsis lagopus	Species
+OTU139	Fungi	Ascomycota	Sordariomycetes	Hypocreales	Nectriaceae			Family
+OTU137	Fungi	Ascomycota	Dothideomycetes	Capnodiales				Order
+OTU140	Fungi	Ascomycota	Sordariomycetes	Hypocreales	Bionectriaceae	Acremonium	Acremonium fusidioides	Species
+OTU136	Fungi	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierellaceae	Mortierella		Genus
+OTU138	Fungi							Kingdom
+OTU141	Fungi	Ascomycota	Leotiomycetes	Helotiales	Hyaloscyphaceae			Family
+OTU145	Fungi	Ascomycota	Sordariomycetes	Chaetosphaeriales	Chaetosphaeriaceae			Family
+OTU142	Fungi							Kingdom
+OTU146	Fungi	Basidiomycota	Tremellomycetes	Tremellales	Bulleribasidiaceae	Vishniacozyma		Genus
+OTU143	Fungi	Ascomycota						Phylum
+OTU144	Fungi	Ascomycota	Dothideomycetes	Pleosporales				Order
+OTU148	Fungi	Ascomycota	Dothideomycetes					Class
+OTU147	Fungi	Ascomycota	Dothideomycetes	Capnodiales				Order
+OTU149	Fungi	Ascomycota	Sordariomycetes	Hypocreales				Order
+OTU151	Fungi	Ascomycota	Eurotiomycetes	Eurotiales	Aspergillaceae	Penicillium	Penicillium paneum	Species
+OTU153	Fungi	Ascomycota	Sordariomycetes	Hypocreales	Ophiocordycipitaceae	Drechmeria		Genus
+OTU150	Fungi	Ascomycota	Leotiomycetes	Helotiales	Lachnaceae	Lachnum	Lachnum pulverulentum	Species
+OTU152	Fungi	Ascomycota	Sordariomycetes	Sordariales				Order
+OTU154	Fungi	Ascomycota	Sordariomycetes	Hypocreales				Order
+OTU155	Fungi	Basidiomycota	Tremellomycetes	Trichosporonales	Trichosporonaceae	Cutaneotrichosporon	Cutaneotrichosporon smithiae	Species
+OTU156	Fungi	Ascomycota	Leotiomycetes	Helotiales				Order
+OTU157	Fungi	Monoblepharomycota	Monoblepharidomycetes	Monoblepharidales				Order
+OTU161	Fungi	Basidiomycota	Agaricomycetes	Geastrales	Geastraceae	Nidulariopsis	Nidulariopsis iowensis	Species
+OTU159	Fungi	Ascomycota	Eurotiomycetes	Chaetothyriales	Herpotrichiellaceae	Exophiala		Genus
+OTU158	Fungi	Ascomycota	Dothideomycetes	Pleosporales	Sporormiaceae	Sporormiella	Sporormiella irregularis	Species
+OTU162	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Nidulariaceae	Cyathus	Cyathus striatus	Species
+OTU160	Fungi	Ascomycota	Dothideomycetes	Pleosporales				Order
+OTU163	Fungi	Basidiomycota	Microbotryomycetes	Sporidiobolales	Sporidiobolaceae	Rhodotorula		Genus
+OTU167	Fungi	Ascomycota	Dothideomycetes	Pleosporales	Lentitheciaceae	Keissleriella		Genus
+OTU164	Fungi							Kingdom
+OTU165	Fungi	Ascomycota	Leotiomycetes	Thelebolales	Thelebolaceae			Family
+OTU168	Fungi	Basidiomycota	Agaricomycetes	Polyporales	Ganodermataceae	Ganoderma	Ganoderma adspersum	Species
+OTU166	Fungi	Ascomycota	Leotiomycetes					Class
+OTU170	Fungi	Ascomycota	Eurotiomycetes	Eurotiales	Aspergillaceae	Penicillium		Genus
+OTU169	Fungi	Ascomycota	Sordariomycetes	Microascales	Ceratocystidaceae			Family
+OTU172	Fungi	Basidiomycota	Agaricostilbomycetes	Agaricostilbales	Chionosphaeraceae	Chionosphaera	Chionosphaera cuniculicola	Species
+OTU171	Fungi	Basidiomycota	Agaricomycetes	Russulales	Stereaceae	Stereum	Stereum hirsutum	Species
+OTU173	Fungi							Kingdom
+OTU174	Fungi	Basidiomycota	Tremellomycetes	Cystofilobasidiales	Mrakiaceae	Mrakia	Mrakia soli	Species
+OTU177	Fungi	Ascomycota	Saccharomycetes	Saccharomycetales	Phaffomycetaceae	Cyberlindnera	Cyberlindnera dauci	Species
+OTU176	Fungi	Ascomycota	Pezizomycotina cls Incertae sedis	Pezizomycotina ord Incertae sedis	Pezizomycotina fam Incertae sedis	Nematogonum	Nematogonum ferrugineum	Species
+OTU178	Fungi	Ascomycota	Taphrinomycetes	Taphrinales	Taphrinaceae	Taphrina	Taphrina carpini	Species
+OTU175	Fungi	Basidiomycota	Tremellomycetes	Trichosporonales	Trichosporonaceae	Apiotrichum		Genus
+OTU179	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Physalacriaceae	Hymenopellis	Hymenopellis radicata	Species
+OTU180	Fungi	Mucoromycota	Mucoromycetes	Mucorales	Mucoraceae	Mucor	Mucor abundans	Species
+OTU183	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Bolbitiaceae	Conocybe	Conocybe incerta	Species
+OTU181	Fungi	Ascomycota	Sordariomycetes	Hypocreales	Hypocreaceae	Trichoderma	Trichoderma spirale	Species
+OTU182	Fungi	Ascomycota	Sordariomycetes	Hypocreales				Order
