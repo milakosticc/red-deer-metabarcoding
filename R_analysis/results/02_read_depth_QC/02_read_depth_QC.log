@@ -1,0 +1,86 @@
+
+========================================
+LIB1_ITS2 
+========================================
+    Sample Reads Fraction_of_median Low_read_flag
+15 LME1712   256         0.01045837          TRUE
+7  LME1683 10801         0.44125337         FALSE
+4  LME1676 12954         0.52920990         FALSE
+12 LME1691 14334         0.58558706         FALSE
+11 LME1690 17448         0.71280333         FALSE
+9  LME1685 19886         0.81240297         FALSE
+8  LME1684 23289         0.95142577         FALSE
+3  LME1674 24164         0.98717215         FALSE
+14 LME1700 24792         1.01282785         FALSE
+13 LME1696 26966         1.10164229         FALSE
+1  LME1647 28716         1.17313506         FALSE
+16 LME1718 29280         1.19617616         FALSE
+5  LME1677 30123         1.23061525         FALSE
+6  LME1682 32166         1.31407795         FALSE
+2  LME1665 32200         1.31546695         FALSE
+10 LME1688 32632         1.33311545         FALSE
+
+Median reads: 24478 
+10% median screening threshold: 2447.8 
+Samples flagged as extremely low: 1 
+Flagged samples: LME1712 
+
+========================================
+LIB2_trnL 
+========================================
+    Sample Reads Fraction_of_median Low_read_flag
+19 LME1712  7135          0.6829385         FALSE
+3  LME1643  7613          0.7286911         FALSE
+18 LME1700  8780          0.8403924         FALSE
+2  LME1641  8890          0.8509213         FALSE
+20 LME1718  9011          0.8625030         FALSE
+9  LME1677  9245          0.8849007         FALSE
+4  LME1647  9553          0.9143814         FALSE
+7  LME1674  9639          0.9226131         FALSE
+8  LME1676  9691          0.9275903         FALSE
+15 LME1690 10381          0.9936348         FALSE
+10 LME1682 10514          1.0063652         FALSE
+14 LME1688 10538          1.0086624         FALSE
+16 LME1691 10990          1.0519263         FALSE
+11 LME1683 11027          1.0554678         FALSE
+1  LME1632 11371          1.0883944         FALSE
+17 LME1696 11377          1.0889687         FALSE
+6  LME1665 11419          1.0929888         FALSE
+5  LME1655 11767          1.1262982         FALSE
+13 LME1685 11869          1.1360613         FALSE
+12 LME1684 12067          1.1550132         FALSE
+
+Median reads: 10447.5 
+10% median screening threshold: 1044.8 
+Samples flagged as extremely low: 0 
+
+========================================
+LIB3_Fungi_ITS1 
+========================================
+    Sample Reads Fraction_of_median Low_read_flag
+17 LME1696  4629          0.2800702         FALSE
+16 LME1691 10599          0.6412754         FALSE
+13 LME1685 12876          0.7790416         FALSE
+4  LME1647 12991          0.7859995         FALSE
+3  LME1643 13099          0.7925339         FALSE
+15 LME1690 13379          0.8094748         FALSE
+20 LME1718 13729          0.8306510         FALSE
+6  LME1665 15116          0.9145692         FALSE
+14 LME1688 15329          0.9274564         FALSE
+18 LME1700 16429          0.9940102         FALSE
+2  LME1641 16627          1.0059898         FALSE
+12 LME1684 17475          1.0572967         FALSE
+7  LME1674 17849          1.0799250         FALSE
+11 LME1683 17965          1.0869434         FALSE
+19 LME1712 18452          1.1164085         FALSE
+9  LME1677 18682          1.1303243         FALSE
+8  LME1676 19954          1.2072846         FALSE
+1  LME1632 22166          1.3411181         FALSE
+10 LME1682 23462          1.4195305         FALSE
+5  LME1655 23727          1.4355639         FALSE
+
+Median reads: 16528 
+10% median screening threshold: 1652.8 
+Samples flagged as extremely low: 0 
+
+STEP 2 QC SCREENING COMPLETED.

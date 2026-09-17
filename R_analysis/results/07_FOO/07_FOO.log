@@ -1,0 +1,116 @@
+
+========================================
+LIB1_ITS2 
+========================================
+
+ LIB1_ITS2 - Genus 
+Total samples: 15 
+Unique assigned taxa: 57 
+
+Top 10 taxa by FOO:
+         Taxon Samples_present Total_samples FOO_percent
+1        Rubus              15            15   100.00000
+2        Viola              13            15    86.66667
+3     Fragaria              13            15    86.66667
+6   Lysimachia              12            15    80.00000
+4     Veronica               8            15    53.33333
+9  Mercurialis               8            15    53.33333
+10   Cardamine               8            15    53.33333
+25       Salix               8            15    53.33333
+23   Centaurea               7            15    46.66667
+29   Euphorbia               7            15    46.66667
+
+ LIB1_ITS2 - Family 
+Total samples: 15 
+Unique assigned taxa: 28 
+
+Top 10 taxa by FOO:
+            Taxon Samples_present Total_samples FOO_percent
+1        Rosaceae              15            15   100.00000
+2    Boraginaceae              13            15    86.66667
+3       Violaceae              13            15    86.66667
+7     Primulaceae              12            15    80.00000
+8   Ranunculaceae              12            15    80.00000
+13     Asteraceae              12            15    80.00000
+10  Euphorbiaceae              11            15    73.33333
+6         Poaceae              10            15    66.66667
+4  Plantaginaceae               9            15    60.00000
+11   Brassicaceae               8            15    53.33333
+
+========================================
+LIB2_trnL 
+========================================
+
+ LIB2_trnL - Genus 
+Total samples: 20 
+Unique assigned taxa: 50 
+
+Top 10 taxa by FOO:
+       Taxon Samples_present Total_samples FOO_percent
+3      Carex              20            20         100
+2     Lamium              18            20          90
+4      Stipa              16            20          80
+5      Viola              16            20          80
+1   Carpinus              15            20          75
+6      Abies              13            20          65
+10   Primula              13            20          65
+26    Galium              12            20          60
+8     Luzula              11            20          55
+14 Hypericum              10            20          50
+
+ LIB2_trnL - Family 
+Total samples: 20 
+Unique assigned taxa: 45 
+
+Top 10 taxa by FOO:
+          Taxon Samples_present Total_samples FOO_percent
+1      Rosaceae              20            20         100
+4     Lamiaceae              20            20         100
+5    Cyperaceae              20            20         100
+12 Boraginaceae              20            20         100
+6       Poaceae              19            20          95
+7     Violaceae              16            20          80
+2    Betulaceae              15            20          75
+3    Solanaceae              15            20          75
+10  Primulaceae              14            20          70
+8      Pinaceae              13            20          65
+
+========================================
+LIB3_Fungi_ITS1 
+========================================
+
+ LIB3_Fungi_ITS1 - Genus 
+Total samples: 20 
+Unique assigned taxa: 68 
+
+Top 10 taxa by FOO:
+           Taxon Samples_present Total_samples FOO_percent
+6  Cystobasidium              13            20          65
+4         Apodus               9            20          45
+12  Sporormiella               8            20          40
+2    Coprinopsis               7            20          35
+3      Ascobolus               6            20          30
+16   Coprinellus               5            20          25
+1      Podospora               4            20          20
+15     Pilobolus               4            20          20
+5       Tausonia               3            20          15
+17     Cytospora               3            20          15
+
+ LIB3_Fungi_ITS1 - Family 
+Total samples: 20 
+Unique assigned taxa: 60 
+
+Top 10 taxa by FOO:
+                 Taxon Samples_present Total_samples FOO_percent
+1        Thelebolaceae              18            20          90
+7     Cystobasidiaceae              13            20          65
+3      Psathyrellaceae              10            20          50
+5  Neoschizotheciaceae              10            20          50
+14       Sporormiaceae               8            20          40
+4         Ascobolaceae               6            20          30
+2        Podosporaceae               4            20          20
+6           Mrakiaceae               4            20          20
+11   Lasiosphaeriaceae               4            20          20
+17        Pilobolaceae               4            20          20
+
+STEP 7 FOO COMPLETED.

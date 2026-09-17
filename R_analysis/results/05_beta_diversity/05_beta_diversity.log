@@ -1,0 +1,96 @@
+Loading required package: permute
+
+========================================
+LIB1_ITS2 
+========================================
+Samples: 15 
+
+PERMANOVA:
+Permutation test for adonis under reduced model
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = bray ~ Location, data = meta, permutations = 999)
+         Df SumOfSqs      R2      F Pr(>F)  
+Model     1  0.18322 0.21427 3.5451   0.04 *
+Residual 13  0.67187 0.78573                
+Total    14  0.85508 1.00000                
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Dispersion test:
+
+Permutation test for homogeneity of multivariate dispersions
+Permutation: free
+Number of permutations: 999
+
+Response: Distances
+          Df   Sum Sq  Mean Sq      F N.Perm Pr(>F)  
+Groups     1 0.084133 0.084133 7.5484    999  0.019 *
+Residuals 13 0.144897 0.011146                       
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+PCoA variance explained: 69.9 % + 11.3 %
+
+========================================
+LIB2_trnL 
+========================================
+Samples: 20 
+
+PERMANOVA:
+Permutation test for adonis under reduced model
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = bray ~ Location, data = meta, permutations = 999)
+         Df SumOfSqs      R2      F Pr(>F)  
+Model     1   0.5050 0.11053 2.2368  0.028 *
+Residual 18   4.0637 0.88947                
+Total    19   4.5686 1.00000                
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Dispersion test:
+
+Permutation test for homogeneity of multivariate dispersions
+Permutation: free
+Number of permutations: 999
+
+Response: Distances
+          Df  Sum Sq  Mean Sq      F N.Perm Pr(>F)
+Groups     1 0.08534 0.085344 2.5164    999  0.123
+Residuals 18 0.61047 0.033915                     
+
+PCoA variance explained: 32.8 % + 20.2 %
+
+========================================
+LIB3_Fungi_ITS1 
+========================================
+Samples: 20 
+
+PERMANOVA:
+Permutation test for adonis under reduced model
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = bray ~ Location, data = meta, permutations = 999)
+         Df SumOfSqs      R2      F Pr(>F)
+Model     1  0.14777 0.05716 1.0913  0.331
+Residual 18  2.43739 0.94284              
+Total    19  2.58517 1.00000              
+
+Dispersion test:
+
+Permutation test for homogeneity of multivariate dispersions
+Permutation: free
+Number of permutations: 999
+
+Response: Distances
+          Df  Sum Sq  Mean Sq      F N.Perm Pr(>F)
+Groups     1 0.06552 0.065517 1.4198    999  0.259
+Residuals 18 0.83060 0.046144                     
+
+PCoA variance explained: 37.1 % + 20.7 %
+
+STEP 5 BETA DIVERSITY COMPLETED.

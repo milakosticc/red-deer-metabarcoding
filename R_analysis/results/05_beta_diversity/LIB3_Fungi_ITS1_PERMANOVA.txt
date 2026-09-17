@@ -1,0 +1,9 @@
+Permutation test for adonis under reduced model
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = bray ~ Location, data = meta, permutations = 999)
+         Df SumOfSqs      R2      F Pr(>F)
+Model     1  0.14777 0.05716 1.0913  0.331
+Residual 18  2.43739 0.94284              
+Total    19  2.58517 1.00000              

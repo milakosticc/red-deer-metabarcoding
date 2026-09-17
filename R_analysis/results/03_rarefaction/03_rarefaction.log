@@ -1,0 +1,39 @@
+Loading required package: permute
+
+============================
+LIB1_ITS2 
+============================
+Samples: 15 
+OTUs: 162 
+Total reads: 359751 
+Minimum sample depth: 10801 
+Maximum sample depth: 32632 
+Rarefaction depth: 10801 
+
+============================
+LIB2_trnL 
+============================
+Samples: 20 
+OTUs: 122 
+Total reads: 202877 
+Minimum sample depth: 7135 
+Maximum sample depth: 12067 
+Rarefaction depth: 7135 
+Warning message:
+In rarecurve(otu, step = 100, sample = min(read_totals), xlab = "Sequencing depth (reads)",  :
+  most observed count data have counts 1, but smallest count is 2
+
+============================
+LIB3_Fungi_ITS1 
+============================
+Samples: 20 
+OTUs: 183 
+Total reads: 324535 
+Minimum sample depth: 4629 
+Maximum sample depth: 23727 
+Rarefaction depth: 4629 
+Warning message:
+In rarecurve(otu, step = 100, sample = min(read_totals), xlab = "Sequencing depth (reads)",  :
+  most observed count data have counts 1, but smallest count is 2
+
+STEP 3 RAREFACTION COMPLETED.

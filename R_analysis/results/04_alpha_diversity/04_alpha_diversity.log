@@ -1,0 +1,81 @@
+Loading required package: permute
+
+========================================
+LIB1_ITS2 
+========================================
+Samples: 15 
+Rarefaction depth: 10801 
+
+Samples per location:
+
+Nadhod Podhod 
+    10      5 
+
+Alpha diversity summary:
+  Location  N Mean_Observed Median_Observed SD_Observed Mean_Shannon
+1   Podhod  5          21.4              26    7.733046    0.4029371
+2   Nadhod 10          28.3              32    8.459708    1.1123766
+  Median_Shannon SD_Shannon
+1      0.3532529  0.1738723
+2      1.2545816  0.4614671
+
+Wilcoxon tests:
+         Metric    W    P_value
+1 Observed_OTUs 38.5 0.11102749
+2       Shannon 44.0 0.02346498
+
+========================================
+LIB2_trnL 
+========================================
+Samples: 20 
+Rarefaction depth: 7135 
+
+Samples per location:
+
+Nadhod Podhod 
+    11      9 
+
+Alpha diversity summary:
+  Location  N Mean_Observed Median_Observed SD_Observed Mean_Shannon
+1   Podhod  9      21.55556              22    4.530759     1.362613
+2   Nadhod 11      25.45455              27    7.407613     1.796625
+  Median_Shannon SD_Shannon
+1       1.165537  0.4361403
+2       2.035435  0.7401811
+
+Wilcoxon tests:
+         Metric  W   P_value
+1 Observed_OTUs 67 0.1958383
+2       Shannon 70 0.1286431
+Warning message:
+In rrarefy(otu, sample = rare_depth) :
+  function should be used for observed counts, but smallest count is 2
+
+========================================
+LIB3_Fungi_ITS1 
+========================================
+Samples: 20 
+Rarefaction depth: 4629 
+
+Samples per location:
+
+Nadhod Podhod 
+    11      9 
+
+Alpha diversity summary:
+  Location  N Mean_Observed Median_Observed SD_Observed Mean_Shannon
+1   Podhod  9      19.44444              19    5.960518     1.079067
+2   Nadhod 11      20.36364              17    9.036290     1.139085
+  Median_Shannon SD_Shannon
+1       1.119350  0.4073235
+2       1.145635  0.3143147
+
+Wilcoxon tests:
+         Metric  W   P_value
+1 Observed_OTUs 50 1.0000000
+2       Shannon 52 0.8792284
+Warning message:
+In rrarefy(otu, sample = rare_depth) :
+  function should be used for observed counts, but smallest count is 2
+
+STEP 4 ALPHA DIVERSITY COMPLETED.

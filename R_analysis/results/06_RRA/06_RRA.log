@@ -1,0 +1,116 @@
+
+========================================
+LIB1_ITS2 
+========================================
+
+ LIB1_ITS2 - Genus 
+Assigned OTUs: 125 / 162 
+Unique assigned taxa: 57 
+
+Top 10 taxa by mean RRA:
+         Taxon Mean_RRA_percent
+1        Rubus       75.0146613
+3     Fragaria        5.2170738
+2        Viola        3.9174919
+4     Veronica        2.3636786
+5     Fraxinus        1.0817076
+6   Lysimachia        0.5568739
+7     Clematis        0.4448953
+9  Mercurialis        0.2716031
+10   Cardamine        0.2486587
+11    Plantago        0.1043702
+
+ LIB1_ITS2 - Family 
+Assigned OTUs: 144 / 162 
+Unique assigned taxa: 28 
+
+Top 10 taxa by mean RRA:
+            Taxon Mean_RRA_percent
+1        Rosaceae       81.3973101
+2    Boraginaceae        7.7483585
+3       Violaceae        3.9174919
+4  Plantaginaceae        2.4680488
+5        Oleaceae        1.0817076
+8   Ranunculaceae        0.6590428
+7     Primulaceae        0.5750126
+6         Poaceae        0.5678769
+11   Brassicaceae        0.3251634
+10  Euphorbiaceae        0.3110087
+
+========================================
+LIB2_trnL 
+========================================
+
+ LIB2_trnL - Genus 
+Assigned OTUs: 65 / 122 
+Unique assigned taxa: 50 
+
+Top 10 taxa by mean RRA:
+       Taxon Mean_RRA_percent
+1   Carpinus       12.5001003
+4      Stipa        7.0861950
+7     Datura        3.9595364
+3      Carex        3.4810876
+6      Abies        2.9177180
+2     Lamium        1.9868925
+10   Primula        1.7835703
+5      Viola        1.5781988
+8     Luzula        1.0055347
+14 Hypericum        0.4499812
+
+ LIB2_trnL - Family 
+Assigned OTUs: 96 / 122 
+Unique assigned taxa: 45 
+
+Top 10 taxa by mean RRA:
+          Taxon Mean_RRA_percent
+1      Rosaceae        38.778965
+3    Solanaceae        14.900257
+2    Betulaceae        12.500100
+6       Poaceae         9.878852
+4     Lamiaceae         3.961586
+5    Cyperaceae         3.481088
+8      Pinaceae         3.327949
+10  Primulaceae         1.791045
+7     Violaceae         1.578199
+12 Boraginaceae         1.220432
+
+========================================
+LIB3_Fungi_ITS1 
+========================================
+
+ LIB3_Fungi_ITS1 - Genus 
+Assigned OTUs: 89 / 183 
+Unique assigned taxa: 68 
+
+Top 10 taxa by mean RRA:
+            Taxon Mean_RRA_percent
+3       Ascobolus        3.2792373
+2     Coprinopsis        3.1330217
+1       Podospora        2.6906232
+5        Tausonia        1.8862290
+6   Cystobasidium        1.4272454
+4          Apodus        1.3450000
+7        Venturia        0.2387275
+8  Triscelophorus        0.1528381
+9          Peziza        0.1359487
+13      Hypholoma        0.1047742
+
+ LIB3_Fungi_ITS1 - Family 
+Assigned OTUs: 105 / 183 
+Unique assigned taxa: 60 
+
+Top 10 taxa by mean RRA:
+                               Taxon Mean_RRA_percent
+1                      Thelebolaceae        4.0078265
+3                    Psathyrellaceae        3.3434774
+4                       Ascobolaceae        3.2792373
+2                      Podosporaceae        2.9678768
+6                         Mrakiaceae        1.8942732
+7                   Cystobasidiaceae        1.4272454
+5                Neoschizotheciaceae        1.3705460
+8                       Venturiaceae        0.2387275
+9  Pezizomycotina fam Incertae sedis        0.1549984
+10                        Pezizaceae        0.1359487
+
+STEP 6 RRA COMPLETED.
