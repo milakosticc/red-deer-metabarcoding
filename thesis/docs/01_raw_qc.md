@@ -70,3 +70,29 @@ No quality-filtering parameters have been finalized.
 
 FASTQ files, sample metadata and research results are stored
 locally and are not included in this GitHub repository.
+
+## Additional QC interpretation – trnL
+
+Inspection of the trnL per-base quality profiles revealed
+high quality across most read positions in both deer species.
+
+A noticeable decrease in quality was observed towards the
+3' ends of several reads, particularly reverse reads (R2).
+
+This pattern was observed in both Cervus elaphus and
+Capreolus capreolus datasets.
+
+These observations will inform subsequent quality-filtering
+tests. No fixed truncation length has been selected.
+
+The final filtering strategy will consider:
+- Read quality after primer removal
+- Amplicon length variation
+- Paired-end overlap requirements
+- Read retention after filtering
+- Successful merging and chimera removal
+
+Raw FastQC module failures alone will not be used as
+a criterion for excluding complete samples.
+
+Detailed QC results remain in the local analysis output.
