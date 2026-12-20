@@ -13,3 +13,15 @@
 *.zip
 *.tar.gz
 *.7z
+
+# Bachelor's thesis – research data protection
+**/samples/
+**/samples.zip
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.rds
+**/analysis_output/
+**/private_metadata/
+**/private_results/
