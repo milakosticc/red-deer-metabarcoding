@@ -25,3 +25,7 @@
 **/analysis_output/
 **/private_metadata/
 **/private_results/
+
+# Python cache
+__pycache__/
+*.pyc
