@@ -120,3 +120,31 @@ A bin-aware alternative is prepared for testing.
 
 The final error estimation approach has not
 yet been selected.
+
+## Standard versus bin-aware model comparison
+
+The bin-aware error estimation approach was
+evaluated using the EE2-filtered ITS2 data.
+
+All four bin-aware error models converged.
+
+Visual assessment indicated that the bin-aware
+models largely eliminated irregular fitted
+curves observed with the default estimator.
+
+Some differences between fitted and observed
+transition frequencies remained.
+
+Plotting warnings associated with non-finite
+values on a logarithmic scale were observed.
+
+These warnings did not indicate failure of
+the error-learning procedure.
+
+The bin-aware approach was selected as the
+preferred candidate for further evaluation.
+
+Final selection remains conditional on
+downstream denoising and merging results.
+
+Standard models were preserved for comparison.
