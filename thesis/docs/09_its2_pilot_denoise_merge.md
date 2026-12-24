@@ -53,3 +53,36 @@ remain local.
 
 The pilot refuses to overwrite an existing
 output directory.
+
+## Pilot comparison completed
+
+Both filtering configurations were evaluated
+using the same six sample-flowcell combinations.
+
+The more permissive expected-error threshold
+increased the recovery of successfully merged
+read pairs in the pilot dataset.
+
+Merging efficiency varied between samples,
+and not every sample showed an increase in
+the percentage of successfully merged reads.
+
+The pilot was enriched for samples with low
+baseline filtering retention and is therefore
+not representative of the entire library.
+
+The more permissive filtering configuration
+is prioritized for further evaluation.
+
+Final parameter selection requires full-dataset
+assessment, including ASV inference, chimera
+removal, and downstream quality checks.
+
+## Additional merging assessment
+
+Potential causes of merging failure include
+insufficient read overlap and mismatches.
+
+These possibilities will be investigated
+before interpreting low merging percentages
+as evidence of poor sequencing quality.
