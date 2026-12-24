@@ -86,3 +86,31 @@ Previous results are not overwritten.
 Filtered FASTQ files, sample metadata and
 unpublished research results remain outside
 the public GitHub repository.
+
+## Additional filtering configuration
+
+A second filtering test was performed using:
+
+- maxEE = c(5, 5)
+- truncLen = c(0, 0)
+- truncQ = 2
+- minLen = 100
+- maxLen = 600
+- maxN = 0
+- matchIDs = TRUE
+
+All filtering parameters except maxEE were
+kept identical to the baseline configuration.
+
+The purpose of this comparison was to evaluate
+sensitivity to the expected-error threshold.
+
+Both configurations remain candidates for
+downstream DADA2 evaluation.
+
+Final parameter selection will also require
+assessment of denoising and paired-end merging.
+
+Numerical results and sample-level comparisons
+are documented privately and are not included
+in this public repository.
